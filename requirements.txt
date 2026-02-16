@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+faster-whisper
+llama-cpp-python
+streamlit
+TTS
+transformers
+torch
+soundfile
