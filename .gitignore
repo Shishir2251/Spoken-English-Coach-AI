@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+venv/
+.env
+
+# Models (never upload)
+models/
+*.gguf
+*.bin
+*.pt
+
+# Audio files
+*.wav
+*.mp3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
